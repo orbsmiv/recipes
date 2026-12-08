@@ -9,4 +9,5 @@
 
 ## Instructions
 
-1. Peel the avocados
+1. Peel the avocados.
+2. Put one avocado in a bowl.
