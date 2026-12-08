@@ -6,6 +6,7 @@
 * lime
 * salt
 * Chilli
+* red onion
 
 ## Instructions
 
